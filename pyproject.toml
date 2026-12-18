@@ -1,0 +1,12 @@
+[project]
+name = "legal-help-eval"
+version = "0.1.0"
+description = "Evaluation harness for a legal information chat assistant: retrieval with citations, safety routing, graded test set, SQLite results"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+claude = ["anthropic"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

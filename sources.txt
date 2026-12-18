@@ -1,0 +1,19 @@
+# Public pages the knowledge base is built from (one URL per line).
+# Text is fetched at run time and is not stored in this repository.
+https://www.legalaid.vic.gov.au/speak-to-us
+https://www.legalaid.vic.gov.au/who-eligible-help
+https://www.legalaid.vic.gov.au/dealing-fines
+https://www.legalaid.vic.gov.au/payment-plans-fines
+https://www.legalaid.vic.gov.au/getting-fine-reviewed
+https://www.legalaid.vic.gov.au/unpaid-fines-and-fines-victoria
+https://www.legalaid.vic.gov.au/toll-fines
+https://www.legalaid.vic.gov.au/work-and-development-permits
+https://www.legalaid.vic.gov.au/family-violence-scheme
+https://www.legalaid.vic.gov.au/family-violence-and-family-violence-intervention-orders
+https://www.legalaid.vic.gov.au/applying-family-violence-intervention-order
+https://www.legalaid.vic.gov.au/breaching-family-violence-intervention-order-safety-notice
+https://www.legalaid.vic.gov.au/personal-safety-intervention-orders
+https://www.legalaid.vic.gov.au/help-before-court-criminal-charges
+https://www.legalaid.vic.gov.au/help-court-duty-lawyer-services
+https://www.legalaid.vic.gov.au/our-offices
+https://www.legalaid.vic.gov.au/using-artificial-intelligence-for-your-legal-problem
