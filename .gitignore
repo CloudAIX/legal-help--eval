@@ -1,0 +1,8 @@
+data/raw/
+data/pages.jsonl
+results/
+eval/human_labels.csv
+__pycache__/
+*.pyc
+.venv/
+.env
